@@ -217,3 +217,11 @@ As a logged-in user that viewing a post, I want to be able to add a comment, so 
 ### How would a user create a comment?
 * Users can add their comment into a text box on the post, and click on the "add comment" button to have their comment posted.
 
+# Follow another user
+As a logged-in user I want to be able to follow others users whos content I like.
+
+## Question
+### How would a user follow another user?
+* Users would be able to click on a "follow" button on a users profile to follow that user.
+* Users can search for another user they would like to follow and click the "follow" button on their page.
+
