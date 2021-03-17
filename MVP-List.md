@@ -33,7 +33,6 @@
 - A new user will automatically follow our "Demo user" on signup.
 
 ## 7. BONUS 
-- Users can only post images of dogs, This will be handled with either an API or a neural net we create.+
+- Users can only post images of dogs, This will be handled with either an API or a neural net we create.
 - Users can add a hashtag to their photo.
 - Users can search for photos based on hashtags.
-- Users dogs will automatically have a hashtag added based on the breed of the dog. (If we get the API to work)
