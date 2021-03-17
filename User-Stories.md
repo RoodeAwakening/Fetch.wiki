@@ -13,7 +13,7 @@ As a user without a profile, I want to be able to create an account via a form, 
 - Sign up route will be "/SignUp"
 
 ### Where should the user be redirected after account creation?
-- User will be redirected to the the home page at "/"
+- User will be redirected to the the home page at "/feed"
 
 ### Will we allow OAuth authentication via a third party?
 - Not yet -- maybe in a future story
