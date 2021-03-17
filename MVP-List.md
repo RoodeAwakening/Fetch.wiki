@@ -26,6 +26,7 @@
 - Logged in users can comment on any image.
 - Logged in users can delete their comments.
 
+
 ## 6. Following & Photo feed
 - A newly logged in user will land on the photo feed page.
 - Users can view photos posted by followed users.
@@ -36,3 +37,5 @@
 - Users can only post images of dogs, This will be handled with either an API or a neural net we create.
 - Users can add a hashtag to their photo.
 - Users can search for photos based on hashtags.
+- Logged in users can like comments.
+- Users can leave comments on other comments.
