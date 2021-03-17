@@ -39,3 +39,4 @@
 - Users can search for photos based on hashtags.
 - Logged in users can like comments.
 - Users can leave comments on other comments.
+- Ability to create a "user story".
