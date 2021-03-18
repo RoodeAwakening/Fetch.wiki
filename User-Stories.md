@@ -194,6 +194,9 @@ As logged-in user, I want to be able to see the overall likes and comments on a 
 ### How would a user view a the number of likes on a photo?
 * Beneath the photo we will show a total likes amount.  
 
+### How would a user view who liked their post?
+* A user can click on the likes to bring up a list of users who liked the post. 
+
 ### How would a user view the comments on a post?
 * Beneath the photo a user would click the comment button to be directed to a comments page for the post.
 
