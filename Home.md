@@ -6,3 +6,4 @@ Welcome to the Dog-Instigram wiki!
 - [User Stories](https://github.com/RoodeAwakening/Fetch/wiki/User-Stories)
 - [Backend Routes](https://github.com/RoodeAwakening/Fetch/wiki/Backend-Routes)
 - [Frontend Routes](https://github.com/RoodeAwakening/Fetch/wiki/Frontend-Routes)
+- [DB Schema](https://github.com/RoodeAwakening/Fetch/wiki/Database-Schema)
