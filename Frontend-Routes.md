@@ -18,3 +18,6 @@
 
 ## `/profile`
 - User's detailed account info
+
+## `/explore`
+- Explore non followed users images
