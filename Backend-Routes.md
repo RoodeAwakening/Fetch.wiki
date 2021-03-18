@@ -57,6 +57,13 @@
         - Return comments for a given post
     - `POST`
         - Create a new comment for a given post
+- **`/posts/:id/tags`**
+    - `GET`
+        - Returns a list of tags for a given post
+    - `POST`
+        - Adds a tag to the given post
+    - `DELETE`
+        - Removes a tag from the given post
 
 <hr>
 
